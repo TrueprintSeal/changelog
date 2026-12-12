@@ -1,0 +1,47 @@
+# TRUEPRINT changelog
+
+What we built, and when. Newest first.
+We only list what is live or clearly marked as building – no announcements dressed up as releases.
+
+TRUEPRINT – The School of Crypto · Proof, not hype. · [trueprint.xyz](https://trueprint.xyz) · [@TruePrintSeal](https://x.com/TruePrintSeal)
+
+---
+
+## December 2026
+
+### 12 Dec
+- **Open seal verifier** – anyone can recompute a Screenshot me fingerprint, in the browser or with Python. [seal-verifier](https://github.com/TrueprintSeal/seal-verifier)
+- **Public seal data** – every reviewed seal can be downloaded as data for checking.
+- **Seal archive** – signal fingerprints are now archived on GitHub every week, before anyone knows how the coins will do. [seal-archive](https://github.com/TrueprintSeal/seal-archive)
+- **Methodology** – our rules in plain words: risk score, signals and seals, scam database, projects. [methodology](https://github.com/TrueprintSeal/methodology)
+- **Learn: 250 terms** – new sections on reading contracts and pools, judging a project, tokenomics, new chains and DeFi basics. Every card with a longer explanation and an example.
+- **Screenshot me** – unlimited on the website; on X, 2 free seals per account per day by replying `@TruePrintSeal`.
+- *Building:* project pages for new chains – roadmap vs. what really shipped, real usage and contract checks.
+
+### 11 Dec
+- **Cleaner market data** – market cap and launch time now come only from pools with real liquidity and real trading. Tiny "dust pools" can no longer show a fake market cap.
+- **No score for stablecoins and wrapped copies** – their price follows something else, so a memecoin score would mislead.
+
+### 8 Dec
+- **Seal from X** – reply `@TruePrintSeal` under a post to seal it, with an automatic reply and fingerprint.
+- **Share cards** – every seal can be downloaded as an image.
+- **Find a seal** by fingerprint or account.
+- **Signals are now revealed 30 days after they were sent** – late runners count too, winners and losers.
+
+### 6 Dec
+- **Signal score v0** – a public formula from what we measured at the moment of the signal. Only coins with a score of 60 or more become signals.
+- **Screenshots in seals** – an uploaded screenshot becomes part of the fingerprint.
+
+### 5 Dec
+- **Screenshot me** – seal any post on X with a time stamp and a public SHA-256 fingerprint.
+- **Learn as flip cards** – every term with a short and a long explanation.
+
+### 1 Dec
+- **Live sealing of signals** – every signal is fingerprinted the second it is sent; fingerprints are posted every Sunday.
+
+### 30 Nov
+- **Track record starts** – every signal saved from now on, winners and losers. It goes public with our launch.
+
+---
+
+Observation, not advice. We never trade for you and never hold your money.
