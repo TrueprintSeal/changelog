@@ -9,6 +9,11 @@ TRUEPRINT – The School of Crypto · Proof, not hype. · [trueprint.xyz](https:
 
 ## December 2026
 
+### 17 Dec
+- **Official links on every page** – a short line at the top of trueprint.xyz lists our only official channels: X @TruePrintSeal, trueprint.xyz and our support mail. Telegram opens for members at launch. We never DM you first asking for money. [trueprint.xyz/official](https://trueprint.xyz/official)
+- **$TRUEPRINT on the roadmap** – our own token comes together with the platform in January 2027. There is no TRUEPRINT token yet: no presale, no whitelist, no early address. Any "TRUEPRINT" token before launch day is not ours. The date and the one official contract address will be announced only on trueprint.xyz/official and @TruePrintSeal. [Token details](https://trueprint.xyz/roadmap#token)
+- **Roadmap: X check on Robinhood Chain** – at the January start: tag @TruePrintSeal with "check" under a post with a contract address and get our on-chain check as a reply, sealed with a fingerprint. Free: 1 a day. Members: 15 a day.
+
 ### 12 Dec
 - **Open seal verifier** – anyone can recompute a Screenshot me fingerprint, in the browser or with Python. [seal-verifier](https://github.com/TrueprintSeal/seal-verifier)
 - **Public seal data** – every reviewed seal can be downloaded as data for checking.
