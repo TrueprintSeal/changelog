@@ -14,6 +14,16 @@ TRUEPRINT – The School of Crypto · Proof, not hype. · [trueprint.xyz](https:
 - **$TRUEPRINT on the roadmap** – our own token comes together with the platform in January 2027. There is no TRUEPRINT token yet: no presale, no whitelist, no early address. Any "TRUEPRINT" token before launch day is not ours. The date and the one official contract address will be announced only on trueprint.xyz/official and @TruePrintSeal. [Token details](https://trueprint.xyz/roadmap#token)
 - **Roadmap: X check on Robinhood Chain** – at the January start: tag @TruePrintSeal with "check" under a post with a contract address and get our on-chain check as a reply, sealed with a fingerprint. Free: 1 a day. Members: 15 a day.
 
+### 13–16 Dec
+*Built – open to everyone at launch in January 2027:*
+- **Rug or Run?** – the daily community game: guess how a real launch ended.
+- **BTC predictions** – sealed calls checked against the real price for 90 days.
+- **Quantum Check** – which projects are really quantum-safe, and which only say so.
+- **Projects** – actively building projects on new chains, with real pools and contract checks.
+- **Clear tool names** – Wallet History, Creator Track Record, Bot Attack Check, Rug Alerts, Sealed Calls, Warnings That Came True, Coin Lifespan, Rug Map.
+- **Install as an app** – TRUEPRINT on your phone's home screen, no app store, no account.
+- **Roadmap** – public, with what is done and what comes next, dated on every change. [trueprint.xyz/roadmap](https://trueprint.xyz/roadmap)
+
 ### 12 Dec
 - **Open seal verifier** – anyone can recompute a Screenshot me fingerprint, in the browser or with Python. [seal-verifier](https://github.com/TrueprintSeal/seal-verifier)
 - **Public seal data** – every reviewed seal can be downloaded as data for checking.
