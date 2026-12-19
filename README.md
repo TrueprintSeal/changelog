@@ -9,6 +9,9 @@ TRUEPRINT – The School of Crypto · Proof, not hype. · [trueprint.xyz](https:
 
 ## December 2026
 
+### 19 Dec
+- **Papers v0.1.1 published** – Whitepaper, Technical Paper and Founder's Journal (Markdown and PDF), plus a Whitepaper edition without token details. Planned items are marked as planned; every function is labelled Public, Internal, Local or Planned. [methodology/papers/v0.1.1](https://github.com/TrueprintSeal/methodology/tree/main/papers/v0.1.1) · SHA-256 of `SHA256SUMS.txt`: `11fc68415c8adbd8213c665bf2eb4c434a8f0def7812c163a7a6430e2ea0e9f5`
+
 ### 17 Dec
 - **Official links on every page** – a short line at the top of trueprint.xyz lists our only official channels: X @TruePrintSeal, trueprint.xyz and our support mail. Telegram opens for members at launch. We never DM you first asking for money. [trueprint.xyz/official](https://trueprint.xyz/official)
 - **$TRUEPRINT on the roadmap** – our own token comes together with the platform in January 2027. There is no TRUEPRINT token yet: no presale, no whitelist, no early address. Any "TRUEPRINT" token before launch day is not ours. The date and the one official contract address will be announced only on trueprint.xyz/official and @TruePrintSeal. [Token details](https://trueprint.xyz/roadmap#token)
