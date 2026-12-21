@@ -8,6 +8,12 @@ TRUEPRINT – The School of Crypto · Proof, not hype. · [trueprint.xyz](https:
 ---
 
 ## December 2026
+### 21 Dec
+
+- **Launch target, corrected** – earlier entries (17 and 19 Dec) named January 2027. The product launch is now targeted for **Q1 2027** (a target, not a promise). Token launch is planned after the product launch; no official launch date has been announced and there is no TRUEPRINT token yet.
+- **Strategic roadmap in four phases** – Platform (in development), Intelligence API (planned), Data & Licensing (long-term), Enterprise Intelligence (strategic vision). Summary: [methodology/roadmap.md](https://github.com/TrueprintSeal/methodology/blob/main/roadmap.md). Product first. Token later.
+- **Official links** – the website's [official page](https://trueprint.xyz/official) lists the official channels. *Building – not yet live on the website:* an explicit line "Token contract address: TBA (To be announced)".
+- **Data origin, copyright and privacy** – new page [data-and-copyright.md](https://github.com/TrueprintSeal/methodology/blob/main/data-and-copyright.md).
 
 ### 19 Dec
 - **Papers v0.1.1 published** – Whitepaper, Technical Paper and Founder's Journal (Markdown and PDF), plus a Whitepaper edition without token details. Planned items are marked as planned; every function is labelled Public, Internal, Local or Planned. [methodology/papers/v0.1.1](https://github.com/TrueprintSeal/methodology/tree/main/papers/v0.1.1) · SHA-256 of `SHA256SUMS.txt`: `11fc68415c8adbd8213c665bf2eb4c434a8f0def7812c163a7a6430e2ea0e9f5`
