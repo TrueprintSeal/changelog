@@ -13,7 +13,7 @@ TRUEPRINT – The School of Crypto · Proof, not hype. · [trueprint.xyz](https:
 
 - **Server move completed** – TRUEPRINT now runs on a new, more powerful dedicated server with mirrored NVMe storage and more memory. All data (about 230 GB) was copied and checked file by file with SHA-256 fingerprints before the switch. The website was unavailable for 4 h 48 min during the cutover (21 Dec evening to 22 Dec early morning, UTC). Saved indexing checkpoints were kept – nothing was re-read from block 0.
 - **Whitepaper tab on the roadmap** – the Whitepaper, the Technical Paper and the Founder's Journal (v0.1.1) can now be read and downloaded directly on [trueprint.xyz/roadmap](https://trueprint.xyz/roadmap#whitepaper), with the checksum file. The files are identical to those in [methodology/papers](https://github.com/TrueprintSeal/methodology/tree/main/papers/v0.1.1) (SHA-256 verified).
-- **Roadmap wording tightened** – token-related plans are written as plans, subject to the necessary technical and legal approvals; the Research Leaderboard text now says credit goes to your X handle; the x402 note links to its section; the "Hold to access" idea is no longer on the public roadmap.
+- **Roadmap wording tightened** – token-related plans are written clearly as plans; the Research Leaderboard text now says credit goes to your X handle; the x402 note links to its section; the "Hold to access" idea is no longer on the public roadmap.
 
 ### 21 Dec
 
