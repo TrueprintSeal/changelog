@@ -3,7 +3,7 @@
 What we built, and when. Newest first.
 We only list what is live or clearly marked as building – no announcements dressed up as releases.
 
-TRUEPRINT – The School of Crypto · Proof, not hype. · [trueprint.xyz](https://trueprint.xyz) · [@TruePrintSeal](https://x.com/TruePrintSeal)
+TRUEPRINT -- Independent Blockchain Intelligence · Proof, not hype. · [trueprint.xyz](https://trueprint.xyz) · [@TruePrintSeal](https://x.com/TruePrintSeal)
 
 ---
 
@@ -13,6 +13,8 @@ TRUEPRINT – The School of Crypto · Proof, not hype. · [trueprint.xyz](https:
 
 - **Chain coverage on the new server** -- the block-level history of both supported chains, Robinhood Chain and Elysium, is now fully read and kept current as new blocks arrive. This is the foundation for token and wallet checks that use our own data instead of live look-ups. Derived views on top of it are still being built up and are not complete yet.
 - **Honest status wording** -- where data is still being collected, TRUEPRINT shows "UNKNOWN" instead of an empty or zero result. A gap is never presented as safe.
+- **Multi-agent development infrastructure (internal milestone)** -- TRUEPRINT has successfully integrated OpenAI and Claude into a coordinated development workflow. Planning, implementation, testing, independent review and automated correction now operate within a shared orchestration system. Initial real-world development cycles have been completed successfully. Extended unattended operation is entering its testing phase.
+- **Shared project intelligence (internal milestone)** -- both AI agents now work with a shared project knowledge base, documented architectural decisions, versioned development rules and defined safety boundaries. Persistent task tracking, budget controls and sequential task execution have been implemented and initially tested.
 
 ### 22 Dec
 
