@@ -9,6 +9,11 @@ TRUEPRINT – The School of Crypto · Proof, not hype. · [trueprint.xyz](https:
 
 ## December 2026
 
+### 23 Dec
+
+- **Chain coverage on the new server** -- the block-level history of both supported chains, Robinhood Chain and Elysium, is now fully read and kept current as new blocks arrive. This is the foundation for token and wallet checks that use our own data instead of live look-ups. Derived views on top of it are still being built up and are not complete yet.
+- **Honest status wording** -- where data is still being collected, TRUEPRINT shows "UNKNOWN" instead of an empty or zero result. A gap is never presented as safe.
+
 ### 22 Dec
 
 - **Server move completed** – TRUEPRINT now runs on a new, more powerful dedicated server with mirrored NVMe storage and more memory. All data was copied and checked file by file with SHA-256 fingerprints before the switch. The website was unavailable for 4 h 48 min during the cutover (21 Dec evening to 22 Dec early morning, UTC). Saved indexing checkpoints were kept – nothing was re-read from block 0.
