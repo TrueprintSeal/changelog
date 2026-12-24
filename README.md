@@ -9,6 +9,10 @@ TRUEPRINT -- Independent Blockchain Intelligence · Proof, not hype. · [truepri
 
 ## December 2026
 
+### 24 Dec
+
+- **Roadmap page now has a Blockchain Intelligence Model tab** – the roadmap page is split into tabs: Roadmap, Blockchain Intelligence Model, Tokenomics and Whitepaper. The new tab holds the model behind TRUEPRINT: one infrastructure with several products, the Intelligence Cycle, the umbrella brand, the Transparency Center and the revenue model. Content that was already public was moved, not changed. Planned items stay marked as planned.
+
 ### 23 Dec
 
 - **Chain coverage on the new server** -- the block-level history of both supported chains, Robinhood Chain and Elysium, is now fully read and kept current as new blocks arrive. This is the foundation for token and wallet checks that use our own data instead of live look-ups. Derived views on top of it are still being built up and are not complete yet.
